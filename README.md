@@ -2,7 +2,7 @@
 
 A web app that looks for possible mosquito breeding sites in a photo of a yard, rooftop or street. A user uploads a photo, the model detects containers and places where water can collect (such as tires, buckets, flower pot trays, discarded containers, open tanks and standing water), and the app lists what it found with a simple action for each item.
 
-**Live demo:** [Try the app](PASTE_YOUR_STREAMLIT_LINK_HERE)
+**Live demo:** [Try the app](https://bkouzgmuck2dwp5dprdyow.streamlit.app/)
 
 > This is a learning and portfolio prototype trained on a small self-collected dataset. It finds possible breeding sites only. It cannot tell whether mosquito larvae are present, it can make mistakes, and it does not replace inspection or guidance from health authorities.
 
